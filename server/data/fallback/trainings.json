@@ -1,0 +1,43 @@
+[
+  {
+    "_id": "tr_react",
+    "title": "React 19 Deep Dive",
+    "description": "Master advanced React topics including Server Components, Server Actions, state management with Context, and custom hooks.",
+    "skillsTargeted": ["React"],
+    "durationHours": 12,
+    "resources": [
+      { "type": "Video", "url": "https://react.dev", "title": "React docs & guides" },
+      { "type": "Tutorial", "url": "https://react.dev/reference/react", "title": "API Reference" }
+    ],
+    "assignedEmployees": [
+      { "employeeId": "emp_001", "progress": 80, "completed": false }
+    ]
+  },
+  {
+    "_id": "tr_node",
+    "title": "Full-Stack Node.js & Express.js Developer Track",
+    "description": "Build high-performance REST APIs, configure security policies, handle session stores, and implement Mongoose schema designs.",
+    "skillsTargeted": ["Node.js", "Express.js", "MongoDB"],
+    "durationHours": 24,
+    "resources": [
+      { "type": "Video", "url": "https://nodejs.org", "title": "Node.js core documentation" },
+      { "type": "Course", "url": "https://expressjs.com", "title": "Express server API guides" }
+    ],
+    "assignedEmployees": [
+      { "employeeId": "emp_001", "progress": 0, "completed": false }
+    ]
+  },
+  {
+    "_id": "tr_scrum",
+    "title": "Certified Scrum Master Preparation",
+    "description": "Prepare for the Scrum Alliance certification by mastering agile planning, daily scrums, burndown charts, and product roadmaps.",
+    "skillsTargeted": ["Scrum & Agile", "Leadership"],
+    "durationHours": 8,
+    "resources": [
+      { "type": "Doc", "url": "https://scrumguides.org", "title": "The Official Scrum Guide" }
+    ],
+    "assignedEmployees": [
+      { "employeeId": "emp_002", "progress": 100, "completed": true, "completionDate": "2026-04-15T00:00:00.000Z" }
+    ]
+  }
+]

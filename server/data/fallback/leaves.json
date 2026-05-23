@@ -1,0 +1,67 @@
+[
+  {
+    "_id": "lev_001",
+    "employeeId": "emp_001",
+    "firstName": "Manik",
+    "lastName": "Tyagi",
+    "leaveType": "Sick",
+    "startDate": "2026-05-15T00:00:00.000Z",
+    "endDate": "2026-05-16T00:00:00.000Z",
+    "days": 2,
+    "status": "Approved",
+    "comments": "Recovering from viral fever and chest infection.",
+    "createdAt": "2026-05-14T08:30:00.000Z"
+  },
+  {
+    "_id": "lev_002",
+    "employeeId": "emp_001",
+    "firstName": "Manik",
+    "lastName": "Tyagi",
+    "leaveType": "Annual",
+    "startDate": "2026-06-01T00:00:00.000Z",
+    "endDate": "2026-06-05T00:00:00.000Z",
+    "days": 5,
+    "status": "Pending Approval",
+    "comments": "Attending cousin's wedding ceremony in Delhi.",
+    "createdAt": "2026-05-22T09:15:00.000Z"
+  },
+  {
+    "_id": "lev_003",
+    "employeeId": "emp_002",
+    "firstName": "Priya",
+    "lastName": "Nair",
+    "leaveType": "Casual",
+    "startDate": "2026-05-10T00:00:00.000Z",
+    "endDate": "2026-05-11T00:00:00.000Z",
+    "days": 2,
+    "status": "Approved",
+    "comments": "Urgent house relocation and registry errands.",
+    "createdAt": "2026-05-09T10:00:00.000Z"
+  },
+  {
+    "_id": "lev_004",
+    "employeeId": "emp_003",
+    "firstName": "Devendra",
+    "lastName": "Sharma",
+    "leaveType": "Annual",
+    "startDate": "2026-07-10T00:00:00.000Z",
+    "endDate": "2026-07-20T00:00:00.000Z",
+    "days": 10,
+    "status": "Approved",
+    "comments": "Annual summer vacation trip with family to Shimla.",
+    "createdAt": "2026-05-20T11:45:00.000Z"
+  },
+  {
+    "_id": "lev_005",
+    "employeeId": "emp_002",
+    "firstName": "Priya",
+    "lastName": "Nair",
+    "leaveType": "Casual",
+    "startDate": "2026-05-25T00:00:00.000Z",
+    "endDate": "2026-05-26T00:00:00.000Z",
+    "days": 2,
+    "status": "Pending Approval",
+    "comments": "Routine healthcare checkup and doctor consultation.",
+    "createdAt": "2026-05-22T12:00:00.000Z"
+  }
+]

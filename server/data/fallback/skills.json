@@ -1,0 +1,14 @@
+[
+  { "_id": "sk_react", "name": "React", "category": "Technical" },
+  { "_id": "sk_nodejs", "name": "Node.js", "category": "Technical" },
+  { "_id": "sk_mongodb", "name": "MongoDB", "category": "Technical" },
+  { "_id": "sk_html", "name": "HTML", "category": "Technical" },
+  { "_id": "sk_css", "name": "CSS", "category": "Technical" },
+  { "_id": "sk_express", "name": "Express.js", "category": "Technical" },
+  { "_id": "sk_tailwind", "name": "Tailwind CSS", "category": "Technical" },
+  { "_id": "sk_python", "name": "Python", "category": "Technical" },
+  { "_id": "sk_git", "name": "Git & GitHub", "category": "Technical" },
+  { "_id": "sk_scrum", "name": "Scrum & Agile", "category": "Management" },
+  { "_id": "sk_comm", "name": "Communication", "category": "Soft" },
+  { "_id": "sk_lead", "name": "Leadership", "category": "Soft" }
+]

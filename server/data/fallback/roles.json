@@ -1,0 +1,63 @@
+[
+  {
+    "_id": "role_fe_dev",
+    "title": "Front-End Developer I",
+    "departmentId": "dept_eng",
+    "description": "Responsible for designing and implementing responsive user interface components using modern web technologies.",
+    "requiredSkills": [
+      { "skillName": "React", "minimumLevel": "Intermediate" },
+      { "skillName": "HTML", "minimumLevel": "Expert" },
+      { "skillName": "CSS", "minimumLevel": "Expert" },
+      { "skillName": "Tailwind CSS", "minimumLevel": "Intermediate" },
+      { "skillName": "Git & GitHub", "minimumLevel": "Intermediate" },
+      { "skillName": "Communication", "minimumLevel": "Intermediate" }
+    ],
+    "experienceRequired": 1,
+    "responsibilities": [
+      "Develop responsive and accessible web applications using React and Tailwind CSS.",
+      "Collaborate with UX/UI designers to translate high-fidelity designs into pixel-perfect code.",
+      "Integrate RESTful API endpoints and manage frontend local/global state.",
+      "Participate in code reviews, testing, and continuous deployment workflows."
+    ],
+    "salaryRange": { "min": 60000, "max": 90000 }
+  },
+  {
+    "_id": "role_fs_dev",
+    "title": "Full-Stack Developer II",
+    "departmentId": "dept_eng",
+    "description": "Responsible for designing, developing, and maintaining scalable web applications from frontend interfaces to backend server structures and databases.",
+    "requiredSkills": [
+      { "skillName": "React", "minimumLevel": "Expert" },
+      { "skillName": "Node.js", "minimumLevel": "Intermediate" },
+      { "skillName": "MongoDB", "minimumLevel": "Intermediate" },
+      { "skillName": "Express.js", "minimumLevel": "Intermediate" },
+      { "skillName": "Git & GitHub", "minimumLevel": "Expert" }
+    ],
+    "experienceRequired": 3,
+    "responsibilities": [
+      "Design robust RESTful APIs using Node.js and Express.js.",
+      "Implement highly scalable NoSQL schemas in MongoDB and optimize index queries.",
+      "Build complex and performant user interface components in React.js.",
+      "Set up CI/CD deployment pipelines and configure cloud instances."
+    ],
+    "salaryRange": { "min": 85000, "max": 130000 }
+  },
+  {
+    "_id": "role_pm",
+    "title": "Product Manager",
+    "departmentId": "dept_prod",
+    "description": "Leads the product roadmap, prioritizes sprint deliverables, and acts as a liaison between tech development teams and client stakeholders.",
+    "requiredSkills": [
+      { "skillName": "Scrum & Agile", "minimumLevel": "Expert" },
+      { "skillName": "Communication", "minimumLevel": "Expert" },
+      { "skillName": "Leadership", "minimumLevel": "Intermediate" }
+    ],
+    "experienceRequired": 3,
+    "responsibilities": [
+      "Own and drive the complete product lifecycle from ideation to launch.",
+      "Define key business requirements, user personas, and document comprehensive PRDs.",
+      "Coordinate sprint backlogs, host stand-ups, and align timelines across engineering teams."
+    ],
+    "salaryRange": { "min": 90000, "max": 140000 }
+  }
+]

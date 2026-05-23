@@ -1,0 +1,91 @@
+[
+  {
+    "_id": "emp_001",
+    "userId": "usr_emp_001",
+    "firstName": "Manik",
+    "lastName": "Tyagi",
+    "departmentId": "dept_eng",
+    "currentRole": "Front-End Developer I",
+    "performanceScore": 4.2,
+    "experienceYears": 1.5,
+    "skills": [
+      { "skillName": "React", "level": "Intermediate" },
+      { "skillName": "HTML", "level": "Expert" },
+      { "skillName": "CSS", "level": "Expert" },
+      { "skillName": "Tailwind CSS", "level": "Intermediate" },
+      { "skillName": "Git & GitHub", "level": "Intermediate" },
+      { "skillName": "Communication", "level": "Intermediate" }
+    ],
+    "resumeUrl": "uploads/manik_resume.pdf",
+    "education": [
+      { "degree": "Bachelor of Technology in CSE", "school": "Amity University", "year": 2024 }
+    ],
+    "attendance": [
+      { "date": "2026-05-20T00:00:00.000Z", "status": "Present" },
+      { "date": "2026-05-21T00:00:00.000Z", "status": "Present" }
+    ],
+    "roleReadinessScore": 65,
+    "attritionRisk": 42,
+    "promotionReady": false,
+    "createdAt": "2026-01-03T00:00:00.000Z"
+  },
+  {
+    "_id": "emp_002",
+    "userId": "usr_emp_002",
+    "firstName": "Priya",
+    "lastName": "Nair",
+    "departmentId": "dept_prod",
+    "currentRole": "Product Manager",
+    "performanceScore": 4.8,
+    "experienceYears": 4.0,
+    "skills": [
+      { "skillName": "Scrum & Agile", "level": "Expert" },
+      { "skillName": "Communication", "level": "Expert" },
+      { "skillName": "Leadership", "level": "Intermediate" },
+      { "skillName": "Git & GitHub", "level": "Beginner" }
+    ],
+    "resumeUrl": "uploads/priya_resume.pdf",
+    "education": [
+      { "degree": "MBA in Product Management", "school": "IIM Bangalore", "year": 2022 }
+    ],
+    "attendance": [
+      { "date": "2026-05-20T00:00:00.000Z", "status": "Present" },
+      { "date": "2026-05-21T00:00:00.000Z", "status": "Present" }
+    ],
+    "roleReadinessScore": 92,
+    "attritionRisk": 15,
+    "promotionReady": true,
+    "createdAt": "2026-01-04T00:00:00.000Z"
+  },
+  {
+    "_id": "emp_003",
+    "userId": "usr_emp_003",
+    "firstName": "Devendra",
+    "lastName": "Sharma",
+    "departmentId": "dept_eng",
+    "currentRole": "Engineering Manager",
+    "performanceScore": 3.9,
+    "experienceYears": 8.0,
+    "skills": [
+      { "skillName": "React", "level": "Expert" },
+      { "skillName": "Node.js", "level": "Expert" },
+      { "skillName": "MongoDB", "level": "Intermediate" },
+      { "skillName": "Express.js", "level": "Expert" },
+      { "skillName": "Leadership", "level": "Expert" },
+      { "skillName": "Communication", "level": "Expert" },
+      { "skillName": "Scrum & Agile", "level": "Expert" }
+    ],
+    "resumeUrl": "uploads/devendra_resume.pdf",
+    "education": [
+      { "degree": "Master of Science in Computer Science", "school": "IIT Delhi", "year": 2018 }
+    ],
+    "attendance": [
+      { "date": "2026-05-20T00:00:00.000Z", "status": "Present" },
+      { "date": "2026-05-21T00:00:00.000Z", "status": "Present" }
+    ],
+    "roleReadinessScore": 88,
+    "attritionRisk": 25,
+    "promotionReady": false,
+    "createdAt": "2026-01-05T00:00:00.000Z"
+  }
+]

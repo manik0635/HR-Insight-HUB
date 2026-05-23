@@ -1,0 +1,25 @@
+[
+  {
+    "_id": "app_001",
+    "roleId": "role_fs_dev",
+    "candidateName": "Esha Verma",
+    "candidateEmail": "esha@example.com",
+    "skills": ["React", "CSS", "HTML", "Git & GitHub"],
+    "experienceYears": 2,
+    "resumeText": "Esha Verma. Front-End Engineer. Experience developing React and Javascript interfaces for 2 years. Skilled in responsive design, CSS modules, and Git.",
+    "matchScore": 60,
+    "status": "Applied"
+  },
+  {
+    "_id": "app_002",
+    "roleId": "role_fs_dev",
+    "candidateName": "Aarav Sharma",
+    "candidateEmail": "aarav@example.com",
+    "skills": ["React", "Node.js", "MongoDB", "Express.js", "Git & GitHub"],
+    "experienceYears": 4.5,
+    "resumeText": "Aarav Sharma. Full-Stack Developer with 4+ years experience. Expert in building backend APIs with Node.js and Express.js. Designed MongoDB database indexing pipelines. Built interactive React applications.",
+    "matchScore": 95,
+    "status": "Shortlisted",
+    "interviewDate": "2026-05-25T14:00:00.000Z"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "_id": "fb_001",
+    "employeeId": "emp_001",
+    "reviewerId": "usr_emp_003",
+    "type": "Manager",
+    "ratings": {
+      "execution": 4,
+      "collaboration": 4.5,
+      "communication": 4,
+      "technical": 4
+    },
+    "comments": "Manik is a dedicated front-end developer who consistently completes tasks with pixel-perfect UI. He has shown amazing skill development. He should focus more on backend systems (Node.js/Express) to grow into full-stack.",
+    "period": "2026-Q1"
+  },
+  {
+    "_id": "fb_002",
+    "employeeId": "emp_002",
+    "reviewerId": "usr_admin_001",
+    "type": "Manager",
+    "ratings": {
+      "execution": 5,
+      "collaboration": 4.5,
+      "communication": 5,
+      "technical": 4
+    },
+    "comments": "Priya owns the product backlog completely. She is an exceptional agile leader, manages release deadlines perfectly, and has outstanding stakeholder management skills.",
+    "period": "2026-Q1"
+  }
+]

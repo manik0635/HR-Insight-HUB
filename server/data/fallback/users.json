@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "usr_admin_001",
+    "email": "admin@hrinsight.com",
+    "passwordHash": "$2a$10$tg5HfGz6QmKhZH2tu2CkluS4sml1hxlB6tJjhU7VRbEt5dGhpHn5m",
+    "role": "Admin",
+    "isActive": true,
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "_id": "usr_hr_001",
+    "email": "hr@hrinsight.com",
+    "passwordHash": "$2a$10$tg5HfGz6QmKhZH2tu2CkluS4sml1hxlB6tJjhU7VRbEt5dGhpHn5m",
+    "role": "HR",
+    "isActive": true,
+    "createdAt": "2026-01-02T00:00:00.000Z"
+  },
+  {
+    "_id": "usr_emp_001",
+    "email": "maniktyagi79@gmail.com",
+    "passwordHash": "$2a$10$tg5HfGz6QmKhZH2tu2CkluS4sml1hxlB6tJjhU7VRbEt5dGhpHn5m",
+    "role": "Employee",
+    "isActive": true,
+    "createdAt": "2026-01-03T00:00:00.000Z"
+  },
+  {
+    "_id": "usr_emp_002",
+    "email": "priya@hrinsight.com",
+    "passwordHash": "$2a$10$tg5HfGz6QmKhZH2tu2CkluS4sml1hxlB6tJjhU7VRbEt5dGhpHn5m",
+    "role": "Employee",
+    "isActive": true,
+    "createdAt": "2026-01-04T00:00:00.000Z"
+  },
+  {
+    "_id": "usr_emp_003",
+    "email": "devendra@hrinsight.com",
+    "passwordHash": "$2a$10$tg5HfGz6QmKhZH2tu2CkluS4sml1hxlB6tJjhU7VRbEt5dGhpHn5m",
+    "role": "Employee",
+    "isActive": true,
+    "createdAt": "2026-01-05T00:00:00.000Z"
+  }
+]

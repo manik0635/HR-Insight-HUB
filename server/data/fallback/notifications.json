@@ -1,0 +1,29 @@
+[
+  {
+    "_id": "nt_001",
+    "userId": "usr_emp_001",
+    "title": "New Training Assigned",
+    "message": "You have been assigned to 'React 19 Deep Dive'. Please review and complete your course.",
+    "type": "Training",
+    "isRead": false,
+    "createdAt": "2026-05-20T09:00:00.000Z"
+  },
+  {
+    "_id": "nt_002",
+    "userId": "usr_emp_001",
+    "title": "Appraisal Review Completed",
+    "message": "Your Q1 performance appraisal has been reviewed by Devendra Sharma. View your performance scorecard.",
+    "type": "Alert",
+    "isRead": false,
+    "createdAt": "2026-05-19T10:00:00.000Z"
+  },
+  {
+    "_id": "nt_003",
+    "userId": "usr_hr_001",
+    "title": "Interview Scheduled",
+    "message": "Interview with Aarav Sharma (candidate for Full-Stack Developer II) is scheduled for 2026-05-25.",
+    "type": "Recruitment",
+    "isRead": false,
+    "createdAt": "2026-05-21T08:00:00.000Z"
+  }
+]

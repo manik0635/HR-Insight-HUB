@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "dept_eng",
+    "name": "Engineering",
+    "managerId": "emp_003",
+    "budget": 250000
+  },
+  {
+    "_id": "dept_prod",
+    "name": "Product Management",
+    "managerId": "emp_002",
+    "budget": 120000
+  },
+  {
+    "_id": "dept_hr",
+    "name": "Human Resources",
+    "managerId": "emp_hr_mgr",
+    "budget": 80000
+  }
+]
