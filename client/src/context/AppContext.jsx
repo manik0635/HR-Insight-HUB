@@ -3,8 +3,13 @@ import React, { createContext, useState, useEffect } from 'react';
 export const AppContext = createContext();
 
 const getApiBase = () => {
-  if (import.meta.env.VITE_API_BASE_URL) {
-    return import.meta.env.VITE_API_BASE_URL;
+  let url = import.meta.env.VITE_API_BASE_URL;
+  if (url) {
+    // Automatically append /api if missing in the environment variable
+    if (!url.endsWith('/api') && !url.endsWith('/api/')) {
+      url = url.endsWith('/') ? url + 'api' : url + '/api';
+    }
+    return url;
   }
   const origin = window.location.origin;
   if (origin.match(/:\d+$/)) {
